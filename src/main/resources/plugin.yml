@@ -1,0 +1,17 @@
+name: RequiemPortalOff
+version: '${project.version}'
+main: com.requiem.portaloff.RequiemPortalOff
+api-version: '26.2'
+description: Disable Nether/End portal teleportation
+author: InkVortexOff
+commands:
+  rpf:
+    description: Toggle portal access
+    usage: /rpf <end|nether> <on|off|status>
+permissions:
+  rpf.onoff:
+    description: Allows toggling portals on/off
+    default: op
+  rpf.status:
+    description: Allows checking portal status
+    default: true

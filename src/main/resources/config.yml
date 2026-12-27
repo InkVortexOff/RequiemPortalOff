@@ -1,0 +1,29 @@
+# RequiemPortalOff Configuration
+
+# Порталы: nether / end
+# on/off влияет на весь сервер
+
+messages:
+  # Когда включают портал
+  portal-enabled: "&aПортал &6%portal% &a&lON &a— телепортация разрешена для всех."
+  # Когда выключают портал
+  portal-disabled: "&cМир &6%portal% &c&lвыгружен из памяти! &cТелепортация запрещена."
+  # Статус портала
+  portal-status: "&eПортал %portal%: &f%status%"
+  # Когда вход в портал заблокирован
+  portal-blocked: "&c&lМир выгружен из памяти! &r&7Используйте &6/rpf nether on &7или &6/rpf end on&7."
+  # Неверный тип портала
+  invalid-portal: "&cНеверный тип портала. Используйте &6end &cили &6nether&c."
+  # Неверное действие
+  invalid-action: "&cНеверное действие. Используйте &6on&c, &6off &cили &6status&c."
+  # Нет прав
+  no-permission: "&cУ вас нет прав для выполнения этой команды."
+  # Использование команды
+  usage: "&eИспользование: &6/rpf <end|nether> <on|off|status>"
+  # Только для игроков
+  player-only: "&cЭта команда доступна только игрокам."
+
+# Статусы
+status:
+  on: "&aON"
+  off: "&cOFF"
